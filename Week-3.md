@@ -1,8 +1,22 @@
 ## Description:
 
-***
-
 This week I calculated the sentiment of all of Trump's tweets and displayed them in a graph. The three ratings are positive, negative, and neutral. The date range of the sentiment graph is tied to the range of the tweet graph. As demonstrated in the video, when you change the date range of the tweet graph, it automatically changes the range on the sentiment graph. The sentiment graph is not interactive at all. But now when you click on the tweet graph and select a specific tweet another text box will output the overall sentiment of that tweet. The sentiment is calculated and stored in the original CSV to save on computational time when in display mode. 
 
-## Video:
-[Video Here](https://drive.google.com/open?id=1XGdzI3tSkb7e3OzpLKharC30K1wF4eOa)
+***
+## State of our project:
+A video showing the current state of our project [here](https://drive.google.com/open?id=1XGdzI3tSkb7e3OzpLKharC30K1wF4eOa)
+***
+
+## WIP Updates
+
+* Create a CORPUS of Trumps tweets (e.g. Wordcount, sentiment analysis, possibly co-occurence), load from vector
+  * lowercase, strip: white space, special characters, stemming(?), numbers, punctuation
+* Create another text box that will output a WORD COUNT of words in that tweet of words used over the whole corpus
+  * renderTable(?)
+* Create SENTIMENT ANALYSIS graph:
+  * Tweet: overwhemeling pos/neg
+  * Of whole corpus, possible line graph of positive/negative over TPD
+* WordCloud (of corpus/tweet?)
+* Connect words (in corpus/tweets) to donations
+* Change in sentiment toward certian things
+  * add search bar and plot results (e.g. - guns)
