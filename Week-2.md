@@ -5,6 +5,16 @@ This week we focused on starting the visualization phase of our project using ou
 **A video showing the** [current state of our project](https://drive.google.com/file/d/1ntkm0oUR-V9vhMRKAFHgc9-NdPWkUzyY/view?usp=sharing)
 ***
 
-## WIP
+## WIP Updates
 
-> TODO: Add implementation details and future deliverables (tentative)
+* Create a CORPUS of Trumps tweets (e.g. Wordcount, sentiment analysis, possibly co-occurence), load from vector
+  * lowercase, strip: white space, special characters, stemming(?), numbers, punctuation
+* Create another text box that will output a WORD COUNT of words in that tweet of words used over the whole corpus
+  * renderTable(?)
+* Create SENTIMENT ANALYSIS graph:
+  * Tweet: overwhemeling pos/neg
+  * Of whole corpus, possible line graph of positive/negative over TPD
+* WordCloud (of corpus/tweet?)
+* Connect words (in corpus/tweets) to donations
+* Change in sentiment toward certian things
+  * add search bar and plot results (e.g. - guns)
