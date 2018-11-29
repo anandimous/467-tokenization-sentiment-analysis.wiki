@@ -16,7 +16,5 @@ A video showing the current state of our project [here](https://drive.google.com
 - [x] Create SENTIMENT ANALYSIS graph:
   - [x] Tweet: overwhelming pos/neg
   - [x] Of whole corpus, possible line graph of positive/negative over TPD
-- [ ] WordCloud (of corpus/tweet?)
-- [ ] Connect words (in corpus/tweets) to donations
-- [ ] Change in sentiment toward certian things
+- [ ] Change in sentiment toward certain things
   - [ ] add search bar and plot results (e.g. - guns)
