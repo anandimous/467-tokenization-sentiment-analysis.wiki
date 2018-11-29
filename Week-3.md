@@ -4,7 +4,7 @@ This week I calculated the sentiment of all of Trump's tweets and displayed them
 
 ***
 ## State of our project:
-A video showing the current state of our project [here](https://drive.google.com/open?id=1XGdzI3tSkb7e3OzpLKharC30K1wF4eOa)
+A video showing the current state of our project [here](https://drive.google.com/open?d=1B5lW1MhpAyOry4DxL9Pkv_x0szfoAJRy)
 ***
 
 ## WIP Updates
