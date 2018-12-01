@@ -14,7 +14,5 @@ This week we focused on starting the visualization phase of our project using ou
 - [ ] Create SENTIMENT ANALYSIS graph:
   - [ ] Tweet: overwhelming pos/neg
   - [ ] Of whole corpus, possible line graph of positive/negative over TPD
-- [ ] WordCloud (of corpus/tweet?)
-- [ ] Connect words (in corpus/tweets) to donations
 - [ ] Change in sentiment toward certian things
   - [ ] add search bar and plot results (e.g. - guns)
